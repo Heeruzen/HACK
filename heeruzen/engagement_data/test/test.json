@@ -1,0 +1,12 @@
+{
+    "name": "test",
+    "target": "127.0.0.1",
+    "start_time": 1765650150.0363946,
+    "status": "initialized",
+    "findings": [],
+    "events": [],
+    "modules_executed": [],
+    "current_privilege": "user",
+    "credentials": [],
+    "compromised_hosts": []
+}

@@ -1,0 +1,10 @@
+# heeruzen/requirements.txt
+
+colorama
+requests
+python-nmap
+markdown # Added for report conversion
+openai
+paramiko
+pywinrm
+pymetasploit3

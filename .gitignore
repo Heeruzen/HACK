@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media / junk
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# Large folders you don't want
+Backup/
+Malware/
+Comptia/
+SOC/
+OFFENSIVE/
+Custom EDR/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+{
+    "name": "Vultr_Invasion",
+    "target": "95.179.240.136",
+    "start_time": 1765644374.4598901,
+    "status": "initialized",
+    "findings": [],
+    "events": [],
+    "modules_executed": [],
+    "current_privilege": "user",
+    "credentials": [],
+    "compromised_hosts": []
+}

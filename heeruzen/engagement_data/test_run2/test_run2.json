@@ -1,0 +1,81 @@
+{
+    "name": "test_run2",
+    "target": "127.0.0.1",
+    "start_time": 1765651733.209601,
+    "status": "completed",
+    "findings": [
+        {
+            "title": "Privilege Escalation: Unquoted Service Path Vulnerability",
+            "description": "Found a service with an unquoted path, potentially exploitable.",
+            "severity": "high",
+            "module": "escalate",
+            "details": {
+                "vector": "unquoted_service_path",
+                "service_name": "VulnerableSvc",
+                "path": "C:\\Program Files\\VulnerableApp\\service.exe"
+            },
+            "timestamp": 1765651736.2605946,
+            "id": "finding_1765651736_0"
+        },
+        {
+            "title": "Privilege Escalation: Found Stored Credentials",
+            "description": "Discovered stored credentials (e.g., in scripts, config files).",
+            "severity": "medium",
+            "module": "escalate",
+            "details": {
+                "vector": "stored_credentials",
+                "location": "C:\\Users\\Admin\\Documents\\scripts\\backup.ps1"
+            },
+            "timestamp": 1765651736.2685182,
+            "id": "finding_1765651736_1"
+        },
+        {
+            "title": "Privilege Escalation: Potential Kernel Exploit Found",
+            "description": "Identified a potential kernel exploit vector.",
+            "severity": "critical",
+            "module": "escalate",
+            "details": {
+                "vector": "kernel_exploit",
+                "exploit_name": "example_kernel_exploit"
+            },
+            "timestamp": 1765651736.277449,
+            "id": "finding_1765651736_2"
+        },
+        {
+            "title": "Privilege Escalation: SUID Binary Vulnerability",
+            "description": "Found a misconfigured SUID binary that could be exploited for privilege escalation.",
+            "severity": "high",
+            "module": "escalate",
+            "details": {
+                "vector": "suid_binary",
+                "binary": "/usr/local/bin/custom_tool"
+            },
+            "timestamp": 1765651736.2794023,
+            "id": "finding_1765651736_3"
+        },
+        {
+            "title": "Data Exfiltration: Sensitive data transferred via HTTP/HTTPS POST",
+            "description": "Exfiltrated data using HTTP/HTTPS POST requests.",
+            "severity": "critical",
+            "module": "exfil",
+            "details": {
+                "method": "http_post",
+                "data_size_transferred": "variable"
+            },
+            "timestamp": 1765651738.2897956,
+            "id": "finding_1765651738_4"
+        }
+    ],
+    "events": [],
+    "modules_executed": [
+        "recon",
+        "scan",
+        "exploit",
+        "escalate",
+        "move",
+        "exfil"
+    ],
+    "current_privilege": "user",
+    "credentials": [],
+    "compromised_hosts": []
+}
